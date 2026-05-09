@@ -27,4 +27,4 @@ This project uses K-Means clustering to segment customers based on purchasing be
 
 ## Project Screenshot
 
-![Project Screenshot](Screenshot 2026-05-09 135321.png)
+![Project Screenshot](project_screenshot.png)
